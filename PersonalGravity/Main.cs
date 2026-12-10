@@ -25,7 +25,7 @@ namespace PersonalGravity
 
     public class Main : MelonMod
     {
-        public const string versionStr = "0.11.20";
+        public const string versionStr = "0.11.25";
         public static MelonLogger.Instance Logger;
 
         public static Main Instance;
@@ -294,7 +294,7 @@ namespace PersonalGravity
         public static void SetupEvents()
         {
 
-            CVRGameEventSystem.World.OnUnload.AddListener((message) =>
+            CVRGameEventSystem.World.OnWorldUnload.AddListener((worldId, _) =>
             {
                 try
                 {

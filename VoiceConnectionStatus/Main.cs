@@ -22,7 +22,7 @@ namespace VoiceConnectionStatus
 {
     public class Main : MelonMod
     {
-        public const string versionStr = "0.11.31";
+        public const string versionStr = "0.11.35";
         public static MelonLogger.Instance Logger;
         public static Main Instance;
 
@@ -159,11 +159,11 @@ namespace VoiceConnectionStatus
                 }
             });
 
-            CVRGameEventSystem.World.OnUnload.AddListener((message) =>
+            CVRGameEventSystem.World.OnWorldUnload.AddListener((worldId, _) =>
             {
                 try
                 {
-                    LogLine($"World Unload: {message} ");
+                    LogLine($"World Unload: {worldId} ");
                 }
                 catch (Exception e)
                 {

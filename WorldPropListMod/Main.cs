@@ -10,7 +10,6 @@ using ABI_RC.Core;
 using ABI_RC.Core.Player;
 using ABI_RC.Core.Savior;
 using ABI_RC.Core.Util;
-using ABI_RC.Core.Util.AssetFiltering;
 using HighlightPlus;
 using UnityEngine.Networking;
 using BTKUILib;
@@ -32,7 +31,7 @@ namespace WorldPropListMod
     public class Main : MelonMod
     {
         public static MelonLogger.Instance Logger;
-        public const string versionStr = "0.8.1";
+        public const string versionStr = "0.8.5";
 
         public static MelonPreferences_Category cat;
         private const string catagory = "WorldPropListMod";

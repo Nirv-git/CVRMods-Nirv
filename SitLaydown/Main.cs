@@ -24,7 +24,7 @@ namespace SitLaydown
 
     public class Main : MelonMod
     {
-        public const string versionStr = "1.11.19";
+        public const string versionStr = "1.11.25";
         public static MelonLogger.Instance Logger;
 
         public static Main Instance;
@@ -406,7 +406,7 @@ namespace SitLaydown
                 }
             });
 
-            CVRGameEventSystem.World.OnUnload.AddListener((message) =>
+            CVRGameEventSystem.World.OnWorldUnload.AddListener((worldId, _) =>
             {
                 try
                 {

@@ -3,7 +3,6 @@ using ABI_RC.Core.Networking;
 using ABI_RC.Core.Player;
 using ABI_RC.Core.Savior;
 using ABI_RC.Systems.ChatBox;
-using ABI_RC.Systems.ChatBox.Messages;
 using MelonLoader;
 using System;
 using System.Collections;
@@ -24,7 +23,7 @@ namespace ChatBox_History
     public class Main : MelonMod
     {
         public static MelonLogger.Instance Logger;
-        public const string versionStr = "0.0.5";
+        public const string versionStr = "0.0.8";
 
         public static MelonPreferences_Category cat;
         private const string catagory = "ChatBox_History";
@@ -74,7 +73,7 @@ namespace ChatBox_History
 
         public static float GetDistance(string senderGuid)
         {
-            var obj = GameObject.Find($"{senderGuid}/[PlayerAvatar]")?.transform?.GetChild(0)?.gameObject;
+            var obj = GameObject.Find($"{senderGuid}/[PlayerAvatar]")?.gameObject;
             if (obj == null)
                 return -1f;
             return Vector3.Distance(PlayerSetup.Instance.AvatarObject.transform.position, obj.transform.position);
