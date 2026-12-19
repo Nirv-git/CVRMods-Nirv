@@ -9,9 +9,8 @@
 [HideDragonWingsMod](HideDragonWingsMod) [Download](https://github.com/Nirv-git/CVRMods-Nirv/releases/download/BTKUI_2-Updates/HideDragonWings.dll)     
 [QMShutdownOptionsMod](QMShutdownOptionsMod) [Download](https://github.com/Nirv-git/CVRMods-Nirv/releases/download/BTKUI_2-Updates/QMShutdownOptionsMod.dll)    
 [PlayerLocator](PlayerLocator) [Download](https://github.com/Nirv-git/CVRMods-Nirv/releases/download/CVR2024r174/PlayerLocator.dll)            
-[ShrinkOtherHeads](ShrinkOtherHeads) [Download]()         
-[QuickMenu-TriggerPositionAdjust](QuickMenu-TriggerPositionAdjust) [Download](https://github.com/Nirv-git/CVRMods-Nirv/releases/download/WorldProp0.7.10PortMirror2.1.21QMTrigPosAdj0.0.3VoiceAttenRework0.0.8/QuickMenuTriggerPositionAdjust.dll)             
-[VoiceFallOffCurveAdj](VoiceFallOffCurveAdj) [Download](https://github.com/Nirv-git/CVRMods-Nirv/releases/download/WorldProp0.7.10PortMirror2.1.21QMTrigPosAdj0.0.3VoiceAttenRework0.0.8/VoiceFallOffCurveAdj.dll)    
+[ShrinkOtherHeads](ShrinkOtherHeads) [Download]()                  
+[VoiceFallOffCurveAdj](VoiceFallOffCurveAdj) [Download](https://github.com/Nirv-git/CVRMods-Nirv/releases/download/FixAvatarAnimatorScaling0.0.5/VoiceFallOffCurveAdj.dll)    
 
 # ReadMe
 Detailed ReadMe's for each mod can be found in their respective folders on this repository. If you have any questions please open an Issue or ask in the `help-and-support` channel on the [CVRMG Discord](https://discord.gg/dndGPM3bxu)
@@ -26,3 +25,6 @@ The following mods have been retired
 |NoMenuTouch  | Menu Touch should be removed in 2024r174 |
 |Fix_RotationBlockedAvatar  | Fixed in CVR 2024r175 |
 | WorldDetailsPage | Outdated after 2023r17 |
+| QuickMenu-TriggerPositionAdjust | UIX is retired and this feature is in the base game quickmenu now | 
+| FadeBlockedAvatar | Broke in 2026.4.0, unlikely to be updated |
+
