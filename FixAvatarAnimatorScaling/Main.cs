@@ -25,7 +25,7 @@ namespace FixAvatarAnimatorScaling
     public class Main : MelonMod
     {
         public static MelonLogger.Instance Logger;
-        public const string versionStr = "0.0.2";
+        public const string versionStr = "0.0.5";
 
         public static MelonPreferences_Category cat;
         private const string catagory = "FixAvatarAnimatorScaling";
@@ -42,15 +42,11 @@ namespace FixAvatarAnimatorScaling
 
             cat = MelonPreferences.CreateCategory(catagory, "Fix Avatar Animator Scaling");
 
-            blockDetection = MelonPreferences.CreateEntry(catagory, nameof(blockDetection), true, "Suppress BlockScalingDetection() on avatar load");
+            blockDetection = MelonPreferences.CreateEntry(catagory, nameof(blockDetection), true, "Suppress BlockScalingDetection() on avatar load to allow animator to set scale");
             bypassRestrictions = MelonPreferences.CreateEntry(catagory, nameof(bypassRestrictions), true, "Bypass 0.2-5m limits and use 0.01-10000m or world limits if exist");
-            extendGestureScaling = MelonPreferences.CreateEntry(catagory, nameof(extendGestureScaling), true, "Extend gesture scaling range");
+            extendGestureScaling = MelonPreferences.CreateEntry(catagory, nameof(extendGestureScaling), false, "Extend gesture scaling range");
             gestureMin = MelonPreferences.CreateEntry(catagory, nameof(gestureMin), 0.05f, "Gesture Scaling Min");
-            gestureMax = MelonPreferences.CreateEntry(catagory, nameof(gestureMax), 20f, "Gesture Scaling Max");
-
-
-
-
+            gestureMax = MelonPreferences.CreateEntry(catagory, nameof(gestureMax), 10f, "Gesture Scaling Max");
         }
     }
 }

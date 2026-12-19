@@ -56,10 +56,6 @@ namespace FixAvatarAnimatorScaling
 
                 if (Main.bypassRestrictions.Value)
                 {
-                    //if (!float.IsFinite(meters))
-                    //{
-                    //    __result = false;
-                    //}
                     if (source != HeightSource.World && !UniversalScaling.ManualScalingAllowed)
                     {
                         __result = false;
@@ -68,16 +64,17 @@ namespace FixAvatarAnimatorScaling
                     if (source != HeightSource.User)
                     {
                         if (source != HeightSource.External)
-                        {
+                        {   //World
                             valueTuple = new ValueTuple<float, float>(0.01f, 10000f);
                         }
                         else
-                        {
-                            valueTuple = new ValueTuple<float, float>(UniversalScaling._worldMinimum ?? 0.01f, UniversalScaling._worldMaximum ?? 10000f);
+                        {   //External
+                            //valueTuple = new ValueTuple<float, float>(UniversalScaling._worldMinimum ?? 0.01f, UniversalScaling._worldMaximum ?? 10000f);
+                            valueTuple = new ValueTuple<float, float>(heightMin, heightMax);
                         }
                     }
                     else
-                    {
+                    {   //User
                         valueTuple = new ValueTuple<float, float>(heightMin, heightMax);
                     }
                     ValueTuple<float, float> valueTuple2 = valueTuple;
